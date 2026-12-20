@@ -22,13 +22,13 @@ I'm interested in software development, machine learning and automation, and I l
 
 ### Projects
 
-| Project | Status |
-| :-- | :-- |
-| Dayflow, a personal life OS | Private, in development |
-| Genius Game | Private, in development |
-| Turbo Type: Street Rivals | Private, in development |
+| Project | Description | Stack |
+| :-- | :-- | :-- |
+| [**Dayflow**](https://dayflow-plum-eight.vercel.app) | Personal productivity app with tasks, routines, calendar, alarms, notes, goals, habits and analytics. Installable as a PWA, with a native Android build for reliable alarms. Data stays on the user's device. | React, TypeScript, Tailwind CSS, Vite, Android |
+| [**Turbo Type: Street Rivals**](https://turbo-type-street-rivals.vercel.app) | Browser-based 3D typing racing game where your typing speed drives the car. Includes online multiplayer, driver login and international circuits. | React, TypeScript, Three.js, Express, WebSockets, Firebase |
+| **Genius Game** | Brain-training collection of 100 mini games covering memory, math, logic and word puzzles, with difficulty levels, profiles and a PWA install. | React, TypeScript, Vite, Tailwind CSS |
 
-I'll add public projects here as they're ready.
+The source repositories are private. The live apps are linked above.
 
 ### GitHub activity
 
