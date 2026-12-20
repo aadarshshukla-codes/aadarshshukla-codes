@@ -1,8 +1,8 @@
 <div align="center">
 
-# Aadarsh Shukla
+# Hi there, I'm Aadarsh Shukla 👋
 
-**B.Tech CSE student at LNCT Group of Colleges**
+### B.Tech CSE Student · Aspiring AI/ML Engineer · Software Developer
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Learning+Data+Structures+%26+Algorithms;Exploring+Generative+AI+%26+Agentic+AI;Building+Full+Stack+Web+Apps;Automating+things+with+Python" alt="Typing animation"></a>
 
@@ -20,7 +20,15 @@
 
 ## About
 
-I'm a Computer Science Engineering student interested in software development, AI and automation. I have built web apps and games with React and TypeScript, and I'm now going deeper into machine learning, generative AI and agentic AI.
+I'm a Computer Science student at **LNCT Group of Colleges** who likes turning ideas into working software. So far I've built:
+
+- a personal productivity app with tasks, alarms, habits and analytics
+- a 3D typing racing game with online multiplayer
+- a brain-training app with 100 mini games
+
+Right now I'm going deeper into **machine learning, generative AI and agentic AI**, and building small automations in Python along the way.
+
+I'm looking for internship and entry-level opportunities in software development and AI. If you'd like to talk, reach out on LinkedIn or by email.
 
 ## Skills
 
