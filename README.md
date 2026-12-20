@@ -67,14 +67,19 @@ I'm a Computer Science Engineering student at **LNCT Group of Colleges**, intere
 </p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aadarshshukla-codes&theme=github-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true" alt="Contribution graph" width="100%">
+<img src="assets/activity.svg" alt="Contribution graph" width="100%">
 </p>
 
 ---
 
 ### 🎯 Currently learning
 
-Data structures and algorithms · Machine learning fundamentals · Full stack development · Python automation
+| | Focus | What I'm working on |
+| :-: | :-- | :-- |
+| 🧮 | **Data Structures & Algorithms** | Problem solving and writing efficient code |
+| 🤖 | **Machine Learning** | Fundamentals, Python libraries and small experiments |
+| 🌐 | **Full Stack Development** | React, TypeScript, Node.js and building real apps |
+| ⚙️ | **Python Automation** | Scripts and tools that save time |
 
 ---
 
