@@ -60,11 +60,14 @@ I'm a Computer Science Engineering student at **LNCT Group of Colleges**, intere
 
 ---
 
-### 📊 GitHub stats
+### 📈 Contribution activity
 
 <p align="center">
-<img src="assets/stats.svg" height="190" alt="GitHub stats">
-<img src="assets/langs.svg" height="190" alt="Most used languages">
+<img src="https://streak-stats.demolab.com/?user=aadarshshukla-codes&theme=github-dark&hide_border=true" alt="Contribution streak">
+</p>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aadarshshukla-codes&theme=github-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true" alt="Contribution graph" width="100%">
 </p>
 
 ---
