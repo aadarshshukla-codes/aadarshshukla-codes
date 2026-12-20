@@ -74,12 +74,15 @@ I'm a Computer Science Engineering student at **LNCT Group of Colleges**, intere
 
 ### 🎯 Currently learning
 
-| | Focus | What I'm working on |
-| :-: | :-- | :-- |
-| 🧮 | **Data Structures & Algorithms** | Problem solving and writing efficient code |
-| 🤖 | **Machine Learning** | Fundamentals, Python libraries and small experiments |
-| 🌐 | **Full Stack Development** | React, TypeScript, Node.js and building real apps |
-| ⚙️ | **Python Automation** | Scripts and tools that save time |
+<p align="center">
+<img src="https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI">
+<img src="https://img.shields.io/badge/Agentic_AI-EC4899?style=for-the-badge&logo=probot&logoColor=white" alt="Agentic AI">
+<img src="https://img.shields.io/badge/Machine_Learning-F59E0B?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning">
+<img src="https://img.shields.io/badge/Automation-10B981?style=for-the-badge&logo=githubactions&logoColor=white" alt="Automation">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-0EA5E9?style=for-the-badge&logo=leetcode&logoColor=white" alt="Data Structures %26 Algorithms">
+<img src="https://img.shields.io/badge/Full_Stack_Development-EF4444?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack Development">
+</p>
 
 ---
 
