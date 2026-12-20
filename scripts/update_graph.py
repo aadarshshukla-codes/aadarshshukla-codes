@@ -42,4 +42,5 @@ for i in range(0, 30, 5):
 g.append(f'<path d="{area}" fill="url(#a)"/><path d="{path}" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round"/>')
 g += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>' for (x, y), v in zip(pts, vals) if v]
 g.append('</svg>')
+os.makedirs("assets", exist_ok=True)
 open("assets/activity.svg", "w").write("\n".join(g))
