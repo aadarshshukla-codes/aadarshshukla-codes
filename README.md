@@ -21,13 +21,19 @@
 ## About
 
 - 🎓 **B.Tech CSE student** at LNCT Group of Colleges
-- 💻 **Software developer** building web apps with React and TypeScript
+- 💻 **Software developer** strong in Python, SQL and Power BI, with web apps built in React and TypeScript
 - 🤖 **Learning** machine learning, generative AI and agentic AI
 - ⚙️ **Automating** everyday tasks with Python
 - 🚀 **Open to** internships and entry-level roles in software and AI
 - 📫 **Reach me** on LinkedIn or at aadarsh.k.shukla@gmail.com
 
 ## Skills
+
+**Data and analytics**<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
 
 **Languages**<br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -43,10 +49,9 @@
 <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
 
-**Backend and data**<br>
+**Backend**<br>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
 <img src="https://img.shields.io/badge/Express-444444?style=for-the-badge&logo=express&logoColor=white" alt="Express">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
 
 **Tools**<br>
