@@ -20,15 +20,12 @@
 
 ## About
 
-I'm a Computer Science student at **LNCT Group of Colleges** who likes turning ideas into working software. So far I've built:
-
-- a personal productivity app with tasks, alarms, habits and analytics
-- a 3D typing racing game with online multiplayer
-- a brain-training app with 100 mini games
-
-Right now I'm going deeper into **machine learning, generative AI and agentic AI**, and building small automations in Python along the way.
-
-I'm looking for internship and entry-level opportunities in software development and AI. If you'd like to talk, reach out on LinkedIn or by email.
+- 🎓 **B.Tech CSE student** at LNCT Group of Colleges
+- 💻 **Software developer** building web apps with React and TypeScript
+- 🤖 **Learning** machine learning, generative AI and agentic AI
+- ⚙️ **Automating** everyday tasks with Python
+- 🚀 **Open to** internships and entry-level roles in software and AI
+- 📫 **Reach me** on LinkedIn or at aadarsh.k.shukla@gmail.com
 
 ## Skills
 
