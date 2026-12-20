@@ -12,7 +12,13 @@ I'm interested in software development, machine learning and automation, and I l
 
 ### Tech stack
 
-<img src="assets/stack.svg" alt="Tech stack: Python, C, C++, JavaScript, TypeScript, HTML, CSS, React, Tailwind, Vite, Node.js, Express, MySQL, Firebase, Git, GitHub, VS Code, Vercel" width="100%">
+| | |
+| :-- | :-- |
+| **Languages** | Python, C, C++, JavaScript |
+| **Web** | HTML, CSS, JavaScript |
+| **Database** | MySQL |
+| **Tools** | Git, GitHub, VS Code |
+| **Exploring** | Machine learning, APIs, automation |
 
 ### Projects
 
