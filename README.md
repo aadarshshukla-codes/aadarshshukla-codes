@@ -4,6 +4,8 @@
 
 ### B.Tech CSE Student · Aspiring AI/ML Engineer · Software Developer
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Learning+Data+Structures+%26+Algorithms;Exploring+AI+%26+Machine+Learning;Building+Full+Stack+Web+Apps;Automating+things+with+Python" alt="Typing animation"></a>
+
 <p>
 <a href="https://www.linkedin.com/in/aadarsh-kumar-shukla-59552b451"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:aadarsh.k.shukla@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -64,18 +66,6 @@ I'm a Computer Science Engineering student at **LNCT Group of Colleges**, intere
 <img src="assets/stats.svg" height="190" alt="GitHub stats">
 <img src="assets/langs.svg" height="190" alt="Most used languages">
 </p>
-
----
-
-### 🚀 Projects
-
-| Project | Description | Stack |
-| :-- | :-- | :-- |
-| [**Dayflow**](https://dayflow-plum-eight.vercel.app) | Personal productivity app with tasks, routines, calendar, alarms, notes, goals, habits and analytics. Installable as a PWA, with a native Android build for reliable alarms. Data stays on the user's device. | React, TypeScript, Tailwind CSS, Vite, Android |
-| [**Turbo Type: Street Rivals**](https://turbo-type-street-rivals.vercel.app) | Browser-based 3D typing racing game where your typing speed drives the car. Includes online multiplayer, driver login and international circuits. | React, TypeScript, Three.js, Express, WebSockets, Firebase |
-| **Genius Game** | Brain-training collection of 100 mini games covering memory, math, logic and word puzzles, with difficulty levels, profiles and a PWA install. | React, TypeScript, Vite, Tailwind CSS |
-
-The source repositories are private. The live apps are linked above.
 
 ---
 
